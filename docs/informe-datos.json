@@ -1,0 +1,489 @@
+{
+  "filas_excel": 7383,
+  "codigos_excel": 7383,
+  "productos_generados": 3302,
+  "variantes_generadas": 7383,
+  "grupos_con_varias_medidas": 898,
+  "max_variantes": 146,
+  "max_variantes_producto": "Manga Polietileno Transp",
+  "codigos_con_medida_repetida": 295,
+  "imagenes_reutilizadas": 2739,
+  "imagenes_generadas": 0,
+  "imagenes_fotos_reales": 67,
+  "productos_sin_medida": 810,
+  "ejemplos_agrupacion": [
+    {
+      "producto": "Abrazadera Autolock PPR HOF",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm",
+        "25 mm",
+        "32 mm",
+        "40 mm",
+        "50 mm"
+      ],
+      "total": 5
+    },
+    {
+      "producto": "Abrazaderas Fusion THC Gris",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "16 mm",
+        "20 mm",
+        "25 mm",
+        "32 mm",
+        "40 mm",
+        "50 mm",
+        "63 mm"
+      ],
+      "total": 7
+    },
+    {
+      "producto": "Boquilla Fusion Standard HOF",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm",
+        "25 mm",
+        "32 mm",
+        "40 mm",
+        "50 mm",
+        "63 mm",
+        "75 mm",
+        "90 mm"
+      ],
+      "total": 9
+    },
+    {
+      "producto": "Codo 45g PPR HOF",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm",
+        "25 mm",
+        "32 mm",
+        "40 mm",
+        "50 mm",
+        "63 mm",
+        "75 mm",
+        "90 mm"
+      ],
+      "total": 10
+    },
+    {
+      "producto": "Codo 90g PPR HOF",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm",
+        "25 mm",
+        "32 mm",
+        "40 mm",
+        "50 mm",
+        "63 mm",
+        "75 mm",
+        "90 mm"
+      ],
+      "total": 10
+    },
+    {
+      "producto": "Codo Fusion HE PPR HOF",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm x 1/2\"",
+        "20 mm x 3/4\"",
+        "25 mm x 1/2\"",
+        "25 mm x 3/4\"",
+        "32 mm x 1",
+        "32 mm x 1/2\"",
+        "32 mm x 3/4\"",
+        "40 mm x 1 1/4\""
+      ],
+      "total": 10
+    },
+    {
+      "producto": "Codo Fusion/he THC Gris",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "16 mm x 1/2\"",
+        "20 mm x 1/2\"",
+        "20 mm x 3/4\"",
+        "25 mm x 1/2\"",
+        "25 mm x 3/4\"",
+        "32 mm x 1",
+        "32 mm x 1/2\"",
+        "32 mm x 3/4\""
+      ],
+      "total": 11
+    },
+    {
+      "producto": "Codo Fusion HI Metal PPR HOF",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm x 1/2\"",
+        "20 mm x 3/4\"",
+        "25 mm x 1/2\"",
+        "25 mm x 3/4\"",
+        "32 mm x 1",
+        "32 mm x 1/2\"",
+        "32 mm x 3/4\"",
+        "40 mm x 1 1/4\""
+      ],
+      "total": 10
+    },
+    {
+      "producto": "Codo Fusion/hi THC Gris",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "16 mm x 1/2\"",
+        "20 mm x 1/2\"",
+        "20 mm x 3/4\"",
+        "25 mm x 1/2\"",
+        "25 mm x 3/4\"",
+        "32 mm x 1",
+        "32 mm x 1/2\"",
+        "32 mm x 3/4\""
+      ],
+      "total": 11
+    },
+    {
+      "producto": "Codo HI Girable PPR HOF",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm x 1/2\"",
+        "20 mm x 3/4\"",
+        "25 mm x 1/2\"",
+        "25 mm x 3/4\"",
+        "32 mm x 1"
+      ],
+      "total": 5
+    },
+    {
+      "producto": "Codo PPR G-THC Gris",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "16 mm x 45 mm",
+        "16 mm x 90 mm",
+        "20 mm x 45 mm",
+        "20 mm x 90 mm",
+        "25 mm x 45 mm",
+        "25 mm x 90 mm",
+        "32 mm x 45 mm",
+        "32 mm x 90 mm"
+      ],
+      "total": 22
+    },
+    {
+      "producto": "Codo PPR Girable HI",
+      "categoria": "Línea PPR Fusión",
+      "medidas": [
+        "20 mm x 1/2\"",
+        "20 mm x 3/4\"",
+        "25 mm x 1/2\"",
+        "25 mm x 3/4\"",
+        "32 mm x 3/4\""
+      ],
+      "total": 5
+    }
+  ],
+  "categorias": {
+    "linea-seguridad": 61,
+    "linea-ppr-fusion": 249,
+    "linea-mallas": 105,
+    "linea-llaves-de-paso": 67,
+    "linea-hidraulica": 975,
+    "linea-hdpe": 128,
+    "linea-embalaje": 54,
+    "linea-cobre": 73,
+    "linea-canaletas": 126,
+    "bronce": 176,
+    "linea-articulos-de-riego": 133,
+    "linea-almacenamiento-de-agua-y-tratamiento-de-aguas-servidas": 79,
+    "linea-sanitaria": 158,
+    "linea-valvulas-y-llaves-metalicas": 187,
+    "linea-mangueras": 87,
+    "linea-mangas-polietileno": 40,
+    "linea-conduit-pvc": 38,
+    "linea-colector": 66,
+    "linea-drenaje": 25,
+    "linea-contenedores": 53,
+    "linea-bolsas": 35,
+    "linea-polietileno": 81,
+    "linea-griferias-y-accesorios": 144,
+    "linea-adhesivos": 70,
+    "separadores": 29,
+    "linea-herramientas": 63
+  },
+  "muestras": {
+    "linea-seguridad": [
+      "Antiparra Lente Encon Otr Claro",
+      "Arnes Paracaidista 3 Argollas",
+      "BARRERA NEW YERSEY",
+      "Carpa Tarpaulin Ancho Blanco",
+      "Carpa Tarpaulin Ancho Color AZUL-GR",
+      "Carpa Tarpaulin Ancho Color NARANJO-G",
+      "Carpa Tarpaulin con Ojetillos a / G",
+      "Casco Proteccion con Arnes Color Amarillo"
+    ],
+    "linea-ppr-fusion": [
+      "Abrazadera Autolock PPR HOF",
+      "Abrazaderas Fusion THC Gris",
+      "Abrazaderas fusión o Grampas",
+      "Boquilla Fusion Standard HOF",
+      "Boquilla PPR 20 Prof Extra Teflon HOF",
+      "Boquilla PPR 25 Prof Extra Teflon HOF",
+      "Boquilla PPR 32 Prof Extra Teflon HOF",
+      "Boquilla PPR 40 Prof Extra Teflon HOF"
+    ],
+    "linea-mallas": [
+      "Broche Malla Sombra Bisagra",
+      "Broche Malla Sombra Chico",
+      "BROCHES MALLAS SOMBREADORAS BISAGRA",
+      "Broches para malla",
+      "Filtro Malla Modelo 100 Azud",
+      "Filtro Malla Modelo 100 Azud COD",
+      "Lineal Malla Azul / Blca 65%",
+      "Lineal Malla Azul / Blca 80%"
+    ],
+    "linea-llaves-de-paso": [
+      "AIREADOR ECONOMIZADOR HI",
+      "CUERPO CROMADO SOLDAR MANILLA ANTLLANCA",
+      "CUERPO CROMADO SOLDAR MANILLA ANTUCO",
+      "CUERPO CROMADO SOLDAR MANILLA PUYEHUE",
+      "FILTRO LAVABLE ON LINE CILIT TOP RF 3/4″",
+      "Llave bola gas",
+      "Llave Compacta SO-SO",
+      "Llave de Paso Gas Encimera 1 / 2 HI - HE"
+    ],
+    "linea-hidraulica": [
+      "Abrazadera AC Carbon Crem",
+      "Abrazadera AC Carbon Cremall",
+      "Abrazadera AC Carbon Cremallera",
+      "Abrazadera AC Cremallera",
+      "Abrazadera AC Inox",
+      "Abrazadera AC Inox 1/2",
+      "Abrazadera AC Inox 3/4",
+      "Abrazadera AC Inox 3/8"
+    ],
+    "linea-hdpe": [
+      "ARRANQUE ELF PN 16 (110 a 180)",
+      "ARRANQUE ELF PN 16 (200 a 250)",
+      "ARRANQUE ELF PN 16 (280 a 350)",
+      "ARRANQUE SIMPLE HDPE ELECTROFUSION PN16",
+      "Cañería Alta Densidad",
+      "Cañería HDPE",
+      "Codo 45 HDPE PE 100 DIN Tmf Pn10",
+      "Codo 90 grados HI HDPE\"Plasson\""
+    ],
+    "linea-embalaje": [
+      "Barrica Tapa Zuncho Metal",
+      "Carton Corrugado",
+      "Carton Corrugado 25k 50m",
+      "Carton Corrugado Ancho",
+      "Carton Corrugado para Emb Ancho",
+      "Cartón Corrugado 1,20 por Metro",
+      "Cartón Corrugado 1,20 x 100 mts 50 (kilos)",
+      "CINTA DEMARCATORIA GRIS 50×8 mm"
+    ],
+    "linea-cobre": [
+      "Abrazadera CU",
+      "Abrazadera de Cobre",
+      "Aislante para Cañ Cobre / Pcañ Cobre",
+      "Aislantes para Tira de Cobre",
+      "Boya Cobre para Válvula Est",
+      "Cañ Cobre Tub Rec Imp Rollo 15.20 MTS",
+      "Cañería Cobre 1 Protegida Amarillo",
+      "Cañería Cobre K"
+    ],
+    "linea-canaletas": [
+      "ABRAZADERA TUBO BAJADA",
+      "Abrazadera Tubo Bajada Blanco",
+      "Abrazadera Tubo Bajada Marron",
+      "Abrazadera Tubo Bajada P25 Blanco",
+      "Abrazadera Tubo Bajada P25 Marron",
+      "Abrazadera Tubo Bajada P25 Negro",
+      "Bajada Canaleta Blanco 110",
+      "Bajada Canaleta Blanco Ph 25 80"
+    ],
+    "bronce": [
+      "Acople 1¨ Bronce tipo C Espiga",
+      "ADAPTADOR PEX A COBRE",
+      "Aspersor AQ5-PC Bronce Sectorial 105",
+      "Avon Bronce Eje Corto con Boya",
+      "Base Regador Tap Bronce HI 90g",
+      "Base Regador Tap Bronce HI 180g",
+      "Base Regador Tap Bronce HI 360g",
+      "Bushing Bronce 1 HE x HI"
+    ],
+    "linea-articulos-de-riego": [
+      "Abrazadera Tapón Gotero Integrado",
+      "Aspersor Aq30 1 Plástico Circular Doble Boquilla",
+      "Aspersor Aq46 3 / 4\" Plástico 360g D Boq",
+      "Aspersor AQ46-PC Plast Sect Doble Boq",
+      "ASPERSOR BRONCE 1/2″ 10,5 – 13M",
+      "ASPERSOR BRONCE GIRO COMPLETO 3/4″",
+      "ASPERSOR BRONCE REGULABLE 3/4″",
+      "ASPERSOR DE IMPACTO MAXI PAW"
+    ],
+    "linea-almacenamiento-de-agua-y-tratamiento-de-aguas-servidas": [
+      "Botón Lateral Cromado Estanque Desc Cte",
+      "Botón Superior Cromado Estanque Desc Cte",
+      "Boya Plastica para Alvula Estanque",
+      "Boya Plastica para Válvula Estanque",
+      "Collarín Goma Estanque a Wc",
+      "Cámara Inspeccion para Fosa Septica",
+      "Desgrasador para Fosa Septica",
+      "Elevador de Registro"
+    ],
+    "linea-sanitaria": [
+      "Abrazadera gris",
+      "Acces para Unir Sifón con Lavaplat 2 Tazas",
+      "Acople de Sifón para Lavaplato Doble",
+      "Adap Horizontal Muro / Salida Wc",
+      "Anillo de Goma Sanitario",
+      "Anillos de goma sanitario",
+      "Bisagra Universal P / Tapa Wc Blanca",
+      "Codo 90° sanitario gris"
+    ],
+    "linea-valvulas-y-llaves-metalicas": [
+      "Boya de Cobre para valvula estanque",
+      "BOYA DE PVC PARA VÁLVULA DE ESTANQUE PLANA",
+      "Boya para Válvula Flotante",
+      "Boya para Válvula Flotante 1",
+      "Boya para Válvula Flotante 1/ /4",
+      "Boya PVC para Válvula Est con Soporte",
+      "Boya PVC para Válvula Est Plana",
+      "Boya Válvula Flotante 3\" - 4"
+    ],
+    "linea-mangueras": [
+      "Agroflex",
+      "Airflex",
+      "Airflex Heavy Duty",
+      "Aspiradora",
+      "Bicolor",
+      "Conduflex",
+      "Cristaflex atóxica linea liviana",
+      "Enoflex atóxica linea pesada"
+    ],
+    "linea-mangas-polietileno": [
+      "AMARRA VIÑA",
+      "Folio Polietil Tte",
+      "Folio Polietileno Estabilizado 2 T",
+      "Folio Polietileno Estabilizado 2 Tempo",
+      "Folio Polietileno Negro",
+      "Folio Polietileno Transp",
+      "Lamina Amarra Viña Kilo",
+      "MANGA DE POLIETILENO TRANSPARENTE Virgen 10 a 50 cm ancho"
+    ],
+    "linea-conduit-pvc": [
+      "Abrazadera PVC Conduit",
+      "CAJA ELÉCTRICA CON INSERTO METALICO",
+      "CONDUIT BLANCO TIRAS 3 MTS",
+      "CONDUIT BLANCO TIRAS 6 MTS.",
+      "Conduit en Rollo Azul",
+      "Condulet PVC Conduit",
+      "COPLA CONDUIT",
+      "Copla PVC Conduit 16 Cementar"
+    ],
+    "linea-colector": [
+      "Anillo Goma para Fittings Colector",
+      "Codo PVC Colector",
+      "Codo PVC Colector Inyectado",
+      "CODOS COLECTOR 15°",
+      "CODOS COLECTOR 30°",
+      "CODOS COLECTOR 45°",
+      "CODOS COLECTOR 90°",
+      "Colector"
+    ],
+    "linea-drenaje": [
+      "Copla Flexadren",
+      "Copla para Tubería Flexadren",
+      "Copla Topdren",
+      "Cubo de Drenaje",
+      "Flexadren para Drenaje",
+      "Manguera Flexadren para Drenaje",
+      "Tapagorro Flexadren",
+      "TEE Flexadren"
+    ],
+    "linea-contenedores": [
+      "Balde Albañil Plast Aro Metalico",
+      "Balde Balde Amarillo sin Tapa",
+      "Balde Balde Amarillo sin Tapa C",
+      "Balde Balde Azul sin Tapa",
+      "Balde Balde Rojo sin Tapa",
+      "BALDE CONCRETERO O ALBAÑIL",
+      "Balde Estand sin Tap",
+      "Balde Plástico Tineta con Tapa Blanco"
+    ],
+    "linea-bolsas": [
+      "Bolsa Amarra Plastica",
+      "Bolsa Color",
+      "Bolsa Color para Basura",
+      "Bolsa de Polietileno Amarilla de",
+      "Bolsa de Polietileno Azul",
+      "Bolsa de Polietileno Roja de",
+      "Bolsa de Polietileno Verde de",
+      "Bolsa Fruta 33 Amarillo"
+    ],
+    "linea-polietileno": [
+      "CAÑERIA POLIETILENO",
+      "Cañería Polietileno 1 / 2¨ L Verde",
+      "Cañería Polietileno 1 tipo B",
+      "Cañería Polietileno 1¨ L Verde",
+      "Cañería Polietileno 2¨ L Verde",
+      "Cañería Polietileno 3 / 4¨ L Verde",
+      "Cañería Polietileno 3¨ L Verde",
+      "Cañería Polietileno 11 / 2¨ L Verde"
+    ],
+    "linea-griferias-y-accesorios": [
+      "Aireador Economizador Nibsa para LAVAP-LAVAT",
+      "Aireador Rotular Nibsa M22 x",
+      "Aireador Taum para Monomandos",
+      "Brazo Ducha Metalico al Muro",
+      "Brazo Ducha Plástico al Muro",
+      "Brazo Metal Muro para Plato Ducha",
+      "Brazo Metalico al Muro para Plato Ducha",
+      "Brazo Metalico P / Flex para Plato Ducha"
+    ],
+    "linea-adhesivos": [
+      "Abre Lata Adhesivo en Tarro",
+      "Activado Adhesivo Magico Rex",
+      "Adhesivo 240 cc. Metalico",
+      "Adhesivo 240 cc. P/Humedas s. rapido",
+      "Adhesivo CPVC Sec Rapido Vinilit",
+      "Adhesivo de Montaje Pasta Rex",
+      "Adhesivo Diametros grandes 470CC",
+      "Adhesivo Instantaneo . Rex"
+    ],
+    "separadores": [
+      "Bolsa Separador Ceramica",
+      "Cono 1/2 bolsa 1.000",
+      "Cono 5/8 x 25mm alto bolsa 1.000",
+      "Rueda 30mm para fierro de 8 a 14mm bolsa 500",
+      "Separador Blanco Rueda",
+      "Separador Blanco Rueda 25",
+      "Separador Blanco tipo Cono 5/8",
+      "Separador Blanco tipo Rueda 20 mm"
+    ],
+    "linea-herramientas": [
+      "Abocardador PEX",
+      "Abrazadera a Carbon con Perno",
+      "Abrazadera AC Car con Perno",
+      "Abrazadera AC Carbon con Perno",
+      "Abrazadera AC Carbon con Perno T",
+      "Broca para Acero",
+      "Broca para Acero ¨atyc¨ Hss",
+      "Broca para Concreto"
+    ]
+  },
+  "historicos_conservados": 535,
+  "historicos_representados": 89,
+  "historicos_con_foto": 26,
+  "variantes_totales": 10584,
+  "productos_matriz": 2767,
+  "productos_historicos": 535,
+  "fotos_banco_completadas": 1746,
+  "fotos_banco_sin_coincidencia": 0,
+  "fotos_banco_distintas_usadas": 301,
+  "fotos_banco_max_reutilizacion": 9,
+  "generado": "2026-12-17T13:52:52",
+  "excel": "C:\\Users\\Admin\\Downloads\\matrizlistaprecio.xlsx",
+  "precios": "referenciales de demostración (la matriz no contiene columna de precio)"
+}
