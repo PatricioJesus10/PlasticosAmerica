@@ -1,0 +1,36 @@
+# Python / Backend
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite3
+*.backup
+backups/
+uploads/
+respaldos/
+tmp/
+.tmp/
+
+# Next.js / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+*.tsbuildinfo
+
+# Datos temporales y herramientas
+.tmp/
+respaldos/
+*.log
+
+# Sistema y VS Code
+.DS_Store
+Thumbs.db
+.vscode/
